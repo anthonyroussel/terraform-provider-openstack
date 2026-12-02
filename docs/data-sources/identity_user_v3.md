@@ -26,8 +26,6 @@ The following arguments are supported:
 * `region` - (Optional) The region in which to obtain the V3 Keystone client.
   If omitted, the `region` argument of the provider is used.
 
-* `default_project_id` - (Optional) The default project this user belongs to.
-
 * `domain_id` - (Optional) The domain this user belongs to.
 
 * `enabled` - (Optional) Whether the user is enabled or disabled. Valid
@@ -48,7 +46,7 @@ The following arguments are supported:
 The following attributes are exported:
 
 * `region` - See Argument Reference above.
-* `default_project_id` - See Argument Reference above.
+* `default_project_id` - The default project this user belongs to.
 * `domain_id` - See Argument Reference above.
 * `enabled` - See Argument Reference above.
 * `idp_id` - See Argument Reference above.

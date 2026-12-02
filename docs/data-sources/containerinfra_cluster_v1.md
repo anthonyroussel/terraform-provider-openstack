@@ -48,6 +48,10 @@ attributes are exported:
 
 * `api_address` - COE API address.
 
+* `container_version` - Container software version.
+
+* `floating_ip_enabled` - Whether a floating IP is created for every cluster node.
+
 * `coe_version` - COE software version.
 
 * `cluster_template_id` - The UUID of the V1 Container Infra cluster template.

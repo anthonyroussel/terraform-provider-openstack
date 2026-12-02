@@ -60,12 +60,14 @@ are exported:
 
 * `flavor_id` - The flavor ID of the router.
 
-The `external_fixed_ip` block supports:
-
-* `subnet_id`- Subnet in which the fixed IP belongs to.
-
-* `ip_address` - The IP address to set on the router.
-
 * `routes` - The list of static routes set on the router.
+  * `destination_cidr` - The destination CIDR of the route.
+  * `next_hop` - The next hop IP address of the route.
 
 * `all_tags` - The set of string tags applied on the router.
+
+The `external_fixed_ip` block supports:
+
+* `subnet_id` - Subnet in which the fixed IP belongs to.
+
+* `ip_address` - The IP address to set on the router.

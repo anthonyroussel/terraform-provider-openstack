@@ -28,7 +28,12 @@ data "openstack_networking_port_ids_v2" "ports" {
 
 * `project_id` - (Optional) The owner of the port.
 
+* `tenant_id` - (Optional) The owner of the port. Same as `project_id`.
+
 * `name` - (Optional) The name of the port.
+
+* `dns_name` - (Optional) The DNS name of the port. Requires the Neutron
+  `dns-integration` extension.
 
 * `description` - (Optional) Human-readable description of the port.
 
@@ -57,4 +62,6 @@ data "openstack_networking_port_ids_v2" "ports" {
 
 ## Attributes Reference
 
-`ids` is set to the list of Openstack Port IDs.
+The following attributes are exported:
+
+* `ids` - The list of OpenStack port IDs.

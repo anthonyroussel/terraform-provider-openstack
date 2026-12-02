@@ -38,15 +38,7 @@ The following arguments are supported:
     the `region` argument of the provider is used. Changing this creates a new
     cluster.
 
-* `name` - (Required) The name of the cluster. Changing this creates a new
-    cluster.
-
-* `project_id` - (Optional) The project of the cluster. Required if admin wants
-    to create a cluster in another project. Changing this creates a new
-    cluster.
-
-* `user_id` - (Optional) The user of the cluster. Required if admin wants to
-    create a cluster template for another user. Changing this creates a new
+* `name` - (Optional) The name of the cluster. Changing this creates a new
     cluster.
 
 * `cluster_template_id` - (Required) The UUID of the V1 Container Infra cluster
@@ -101,9 +93,10 @@ The following attributes are exported:
 
 * `region` - See Argument Reference above.
 * `name` - See Argument Reference above.
-* `project_id` - See Argument Reference above.
+* `project_id` - The project of the cluster.
+* `user_id` - The user of the cluster.
 * `created_at` - The time at which cluster was created.
-* `updated_at` - The time at which cluster was created.
+* `updated_at` - The time at which cluster was last updated.
 * `api_address` - COE API address.
 * `coe_version` - COE software version.
 * `cluster_template_id` - See Argument Reference above.

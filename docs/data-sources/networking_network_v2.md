@@ -39,8 +39,6 @@ data "openstack_networking_network_v2" "network" {
 
 * `tenant_id` - (Optional) The owner of the network.
 
-* `availability_zone_hints` - (Optional) The availability zone candidates for the network.
-
 * `transparent_vlan` - (Optional) The VLAN transparent attribute for the
   network.
 
@@ -64,6 +62,9 @@ are exported:
 * `availability_zone_hints` - The availability zone candidates for the network.
 * `transparent_vlan` - See Argument Reference above.
 * `segments` - An array of one or more provider segment objects.
+  * `network_type` - The type of physical network.
+  * `physical_network` - The physical network where this network is implemented.
+  * `segmentation_id` - An isolated segment on the physical network.
 * `mtu` - See Argument Reference above.
 * `dns_domain` - The network DNS domain. Available, when Neutron DNS extension
   is enabled

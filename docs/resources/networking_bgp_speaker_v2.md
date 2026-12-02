@@ -62,7 +62,7 @@ The following arguments are supported:
 
 * `name` – (Optional) A name for the BGP speaker.
 
-* `ip_version` – (Required) The IP version of the BGP speaker. Valid values are
+* `ip_version` – (Optional) The IP version of the BGP speaker. Valid values are
   `4` or `6`. Defaults to `4`. Changing this creates a new BGP speaker.
 
 * `advertise_floating_ip_host_routes` – (Optional) A boolean value indicating
@@ -98,6 +98,8 @@ The following attributes are exported:
   `next_hop` for each route advertised by the BGP speaker. This attribute is
   only populated after the BGP speaker has been created and has established BGP
   sessions with its peers.
+  * `destination` - The destination CIDR of the route.
+  * `next_hop` - The next hop IP address of the route.
 * `dragents` - See Argument Reference above.
 
 ## Import

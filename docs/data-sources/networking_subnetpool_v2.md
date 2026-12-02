@@ -32,9 +32,6 @@ data "openstack_networking_subnetpool_v2" "subnetpool_1" {
 
 * `project_id` - (Optional) The owner of the subnetpool.
 
-* `prefixes` - (Optional) A list of subnet prefixes that are assigned to the
-    subnetpool.
-
 * `default_prefixlen` - (Optional) The size of the subnetpool default prefix
     length.
 
@@ -65,8 +62,9 @@ are exported:
 * `default_quota` - See Argument Reference above.
 * `project_id` - See Argument Reference above.
 * `created_at` - The time at which subnetpool was created.
-* `updated_at` - The time at which subnetpool was created.
-* `prefixes` - See Argument Reference above.
+* `updated_at` - The time at which subnetpool was last updated.
+* `prefixes` - A list of subnet prefixes that are assigned to the
+    subnetpool.
 * `default_prefixlen` - See Argument Reference above.
 * `min_prefixlen` - See Argument Reference above.
 * `max_prefixlen` - See Argument Reference above.

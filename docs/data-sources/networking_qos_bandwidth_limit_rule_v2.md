@@ -31,8 +31,6 @@ data "openstack_networking_qos_bandwidth_limit_rule_v2" "qos_bandwidth_limit_rul
 
 * `max_burst_kbps` - (Optional) The maximum burst size in kilobits of a QoS bandwidth limit rule.
 
-* `direction` - (Optional) The direction of traffic.
-
 ## Attributes Reference
 
 `id` is set to the `qos_policy_id/bandwidth_limit_rule_id` format of the found QoS bandwidth limit rule.
@@ -42,4 +40,4 @@ In addition, the following attributes are exported:
 * `qos_policy_id` - See Argument Reference above.
 * `max_kbps` - See Argument Reference above.
 * `max_burst_kbps` - See Argument Reference above.
-* `direction` - See Argument Reference above.
+* `direction` - The direction of traffic.

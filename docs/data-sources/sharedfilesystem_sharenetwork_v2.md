@@ -29,8 +29,6 @@ data "openstack_sharedfilesystem_sharenetwork_v2" "sharenetwork_1" {
 
 * `description` - (Optional) The human-readable description of the share network.
 
-* `project_id` - (Optional) The owner of the share network.
-
 * `neutron_net_id` - (Optional) The neutron network UUID of the share network.
 
 * `neutron_subnet_id` - (Optional) The neutron subnet UUID of the share network.
@@ -42,8 +40,6 @@ data "openstack_sharedfilesystem_sharenetwork_v2" "sharenetwork_1" {
     GRE, or flat.
 
 * `segmentation_id` - (Optional) The share network segmentation ID.
-
-* `cidr` - (Optional) The share network CIDR.
 
 * `ip_version` - (Optional) The IP version of the share network. Can either be 4 or 6.
 
@@ -61,7 +57,7 @@ attributes are exported:
 * `security_service_id` - See Argument Reference above.
 * `network_type` - See Argument Reference above.
 * `segmentation_id` - See Argument Reference above.
-* `cidr` - See Argument Reference above.
+* `cidr` - The share network CIDR.
 * `ip_version` - See Argument Reference above.
 * `security_service_ids` - The list of security service IDs associated with
     the share network.

@@ -29,8 +29,6 @@ data "openstack_sharedfilesystem_share_v2" "share_1" {
 
 * `description` - (Optional) The human-readable description for the share.
 
-* `project_id` - (Optional) The owner of the share.
-
 * `snapshot_id` - (Optional) The UUID of the share's base snapshot.
 
 * `share_network_id` - (Optional) The UUID of the share's share network.
@@ -58,7 +56,7 @@ are exported:
 * `region` - See Argument Reference above.
 * `name` - See Argument Reference above.
 * `description` - See Argument Reference above.
-* `project_id` - See Argument Reference above.
+* `project_id` - The owner of the share.
 * `snapshot_id` - See Argument Reference above.
 * `share_network_id` - See Argument Reference above.
 * `export_location_path` - See Argument Reference above.
@@ -71,3 +69,5 @@ are exported:
 * `export_locations` - A list of export locations. For example, when a share
     server has more than one network interface, it can have multiple export
     locations.
+  * `path` - The export location path, used to mount the share.
+  * `preferred` - Whether the export location is preferred.

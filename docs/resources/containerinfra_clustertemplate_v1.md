@@ -52,14 +52,6 @@ The following arguments are supported:
 * `name` - (Required) The name of the cluster template. Changing this updates
     the name of the existing cluster template.
 
-* `project_id` - (Optional) The project of the cluster template. Required if
-    admin wants to create a cluster template in another project. Changing this
-    creates a new cluster template.
-
-* `user_id` - (Optional) The user of the cluster template. Required if admin
-    wants to create a cluster template for another user. Changing this creates
-    a new cluster template.
-
 * `apiserver_port` - (Optional) The API server port for the Container
     Orchestration Engine for this cluster template. Changing this updates the
     API server port of the existing cluster template.
@@ -170,9 +162,10 @@ The following attributes are exported:
 
 * `region` - See Argument Reference above.
 * `name` - See Argument Reference above.
-* `project_id` - See Argument Reference above.
+* `project_id` - The project of the cluster template.
+* `user_id` - The user of the cluster template.
 * `created_at` - The time at which cluster template was created.
-* `updated_at` - The time at which cluster template was created.
+* `updated_at` - The time at which cluster template was last updated.
 * `apiserver_port` - See Argument Reference above.
 * `coe` - See Argument Reference above.
 * `cluster_distro` - See Argument Reference above.
@@ -191,7 +184,6 @@ The following attributes are exported:
 * `insecure_registry` - See Argument Reference above.
 * `keypair_id` - See Argument Reference above.
 * `labels` - See Argument Reference above.
-* `links` - A list containing associated cluster template links.
 * `master_lb_enabled` - See Argument Reference above.
 * `network_driver` - See Argument Reference above.
 * `no_proxy` - See Argument Reference above.

@@ -38,8 +38,6 @@ The following arguments are supported:
 
 * `parent_id` - (Optional) The parent of this project.
 
-* `tags` - (Optional) Tags for the project.
-
 * `project_id` - (Optional) The id of the project. Conflicts with any of the
   above arguments.
 
@@ -55,5 +53,5 @@ are exported:
 * `is_domain` - See Argument Reference above.
 * `name` - See Argument Reference above.
 * `parent_id` - See Argument Reference above.
-* `tags` - See Argument Reference above.
+* `tags` - Tags for the project.
 * `project_id` - See Argument Reference above.

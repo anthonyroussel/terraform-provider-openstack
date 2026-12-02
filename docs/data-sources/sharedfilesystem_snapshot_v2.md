@@ -27,8 +27,6 @@ data "openstack_sharedfilesystem_snapshot_v2" "snapshot_1" {
 
 * `description` - (Optional) The human-readable description of the snapshot.
 
-* `project_id` - (Optional) The owner of the snapshot.
-
 * `status` - (Optional) A snapshot status filter. A valid value is `available`, `error`,
     `creating`, `deleting`, `manage_starting`, `manage_error`, `unmanage_starting`,
     `unmanage_error` or `error_deleting`.
@@ -40,7 +38,7 @@ are exported:
 
 * `name` - See Argument Reference above.
 * `description` - See Argument Reference above.
-* `project_id` - See Argument Reference above.
+* `project_id` - The owner of the snapshot.
 * `status` - See Argument Reference above.
 * `size` - The snapshot size, in GBs.
 * `share_id` - The UUID of the source share that was used to create the snapshot.

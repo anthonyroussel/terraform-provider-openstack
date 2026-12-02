@@ -35,17 +35,13 @@ The following arguments are supported:
 * `name` - (Required) The name of the node group. Changing this creates a new
     node group.
 
-* `project_id` - (Optional) The project of the node group. Required if admin
-    wants to create a cluster in another project. Changing this creates a new
-    node group.
-
 * `cluster_id` - (Required) The UUID of the V1 Container Infra cluster.
     Changing this creates a new node group.
 
 * `docker_volume_size` - (Optional) The size (in GB) of the Docker volume.
     Changing this creates a new node group.
 
-* `image_id` - (Required) The reference to an image that is used for nodes of the
+* `image_id` - (Optional) The reference to an image that is used for nodes of the
     node group. Can be set via the `OS_MAGNUM_IMAGE` environment variable.
     Changing this updates the image attribute of the existing node group.
 
@@ -77,9 +73,9 @@ The following attributes are exported:
 
 * `region` - See Argument Reference above.
 * `name` - See Argument Reference above.
-* `project_id` - See Argument Reference above.
+* `project_id` - The project of the node group.
 * `created_at` - The time at which node group was created.
-* `updated_at` - The time at which node group was created.
+* `updated_at` - The time at which node group was last updated.
 * `docker_volume_size` - See Argument Reference above.
 * `role` - See Argument Reference above.
 * `image_id` - See Argument Reference above.
@@ -88,7 +84,6 @@ The following attributes are exported:
 * `node_count` - See Argument Reference above.
 * `min_node_count` - See Argument Reference above.
 * `max_node_count` - See Argument Reference above.
-* `role` - See Argument Reference above.
 
 ## Import
 
