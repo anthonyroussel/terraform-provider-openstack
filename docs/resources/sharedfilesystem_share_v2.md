@@ -50,7 +50,7 @@ The following arguments are supported:
   client. A Shared File System client is needed to create a share. Changing
   this creates a new share.
 
-* `name` - (Optional) The name of the share. Changing this updates the name
+* `name` - (Required) The name of the share. Changing this updates the name
     of the existing share.
 
 * `description` - (Optional) The human-readable description for the share.

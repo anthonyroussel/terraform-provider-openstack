@@ -38,7 +38,7 @@ The following arguments are supported:
     the `region` argument of the provider is used. Changing this creates a new
     cluster.
 
-* `name` - (Required) The name of the cluster. Changing this creates a new
+* `name` - (Optional) The name of the cluster. Changing this creates a new
     cluster.
 
 * `project_id` - (Optional) The project of the cluster. Required if admin wants

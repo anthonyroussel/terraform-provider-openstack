@@ -46,8 +46,9 @@ The following arguments are supported:
 
 * `name` - (Required) A unique name for the resource.
 
-* `flavor_id` - (Required) The flavor ID of the desired flavor for the instance.
-    Changing this creates new instance.
+* `flavor_id` - (Optional) The flavor ID of the desired flavor for the instance.
+    Defaults to the `OS_FLAVOR_ID` environment variable, and is required if it is
+    not set. Changing this creates new instance.
 
 * `configuration_id` - (Optional) Configuration ID to be attached to the instance. Database instance
    will be rebooted when configuration is detached.
@@ -94,7 +95,7 @@ The `network` block supports:
 
 The `user` block supports:
 
-* `name` - (Optional) Username to be created on new instance. Changing this creates a
+* `name` - (Required) Username to be created on new instance. Changing this creates a
     new instance.
 
 * `password` - (Optional) User's password. Changing this creates a
@@ -108,7 +109,7 @@ The `user` block supports:
 
 The `database` block supports:
 
-* `name` - (Optional) Database to be created on new instance. Changing this creates a
+* `name` - (Required) Database to be created on new instance. Changing this creates a
     new instance.
 
 * `collate` - (Optional) Database collation. Changing this creates a new instance.

@@ -31,7 +31,7 @@ The following arguments are supported:
     `region` argument of the provider is used. Changing this creates a new
     QoS policy.
 
-* `name` - (Required) The name of the QoS policy. Changing this updates the name of
+* `name` - (Optional) The name of the QoS policy. Changing this updates the name of
     the existing QoS policy.
 
 * `project_id` - (Optional) The owner of the QoS policy. Required if admin wants to

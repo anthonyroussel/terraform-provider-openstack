@@ -62,7 +62,7 @@ The following arguments are supported:
 
 * `name` – (Optional) A name for the BGP speaker.
 
-* `ip_version` – (Required) The IP version of the BGP speaker. Valid values are
+* `ip_version` – (Optional) The IP version of the BGP speaker. Valid values are
   `4` or `6`. Defaults to `4`. Changing this creates a new BGP speaker.
 
 * `advertise_floating_ip_host_routes` – (Optional) A boolean value indicating

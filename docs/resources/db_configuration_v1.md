@@ -36,12 +36,12 @@ resource "openstack_db_configuration_v1" "test" {
 
 The following arguments are supported:
 
-* `region` - (Required) The region in which to create the db instance. Changing this
-    creates a new instance.
+* `region` - (Optional) The region in which to create the db configuration. Changing this
+    creates a new db configuration.
 
 * `name` - (Required) A unique name for the resource.
 
-* `description` - (Optional) Description of the resource.
+* `description` - (Required) Description of the resource.
 
 * `datastore` - (Required) An array of database engine type and version. The datastore
     object structure is documented below. Changing this creates resource.
@@ -55,8 +55,8 @@ The `datastore` block supports:
 
 The `configuration` block supports:
 
-* `name` - (Optional) Configuration parameter name. Changing this creates a new resource.
-* `value` - (Optional) Configuration parameter value. Changing this creates a new resource.
+* `name` - (Required) Configuration parameter name. Changing this creates a new resource.
+* `value` - (Required) Configuration parameter value. Changing this creates a new resource.
 * `string_type` - (Optional) Whether or not to store configuration parameter value as string. Changing this creates a new resource. See the below note for more information.
 
 ## Attributes Reference

@@ -45,13 +45,12 @@ The following arguments are supported:
 * `docker_volume_size` - (Optional) The size (in GB) of the Docker volume.
     Changing this creates a new node group.
 
-* `image_id` - (Required) The reference to an image that is used for nodes of the
-    node group. Can be set via the `OS_MAGNUM_IMAGE` environment variable.
-    Changing this updates the image attribute of the existing node group.
+* `image_id` - (Optional) The reference to an image that is used for nodes of the
+    node group. If omitted, the image of the cluster is used. Changing this
+    creates a new node group.
 
-* `flavor_id` - (Optional) The flavor for the nodes of the node group. Can be set
-    via the `OS_MAGNUM_FLAVOR` environment variable. Changing this creates a new
-    node group.
+* `flavor_id` - (Optional) The flavor for the nodes of the node group. Changing
+    this creates a new node group.
 
 * `labels` - (Optional) The list of key value pairs representing additional
     properties of the node group. Changing this creates a new node group.
